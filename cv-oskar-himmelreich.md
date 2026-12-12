@@ -10,13 +10,6 @@ AI Engineer and Software Architect with 20+ years of experience, focused on AI-a
 
 ---
 
-## CURRENT AI PROJECTS & FOCUS
-
-- **Intelligent Data Query Systems** (2025): Researching and building solutions (MCP, RAG) to enable natural language querying of customer data in Juakali platform
-- **Receipt Analysis Tool** (2025): Open-source Agentic coding project using Anthropic for intelligent receipt scanning [github.com/himmelreich-it/scan-receipts](https://github.com/himmelreich-it/scan-receipts)
-
----
-
 ## AI & DATA ENGINEERING EXPERTISE
 
 ### Technical Stack
@@ -40,16 +33,16 @@ AI Engineer and Software Architect with 20+ years of experience, focused on AI-a
 - Added agent actions with human approval, a proactive review advisor and a Hostaway MCP server
 - Co-created the "team brain": a shared knowledge base of meetings, decisions and specs used by both people and AI coding assistants
 
-**citizenM Hotels** | Technical Consultant & Performance Engineer | 2022-2025
-- Reduced server infrastructure by 80% (20 to 4 servers) through performance optimization
-- Prevented website outages during traffic spikes, ensuring 100% uptime during major campaigns
-- Delivered AI/Jupyter workshop and designed GDPR compliance architecture
-
-**Veracity Labs** | AI Engineering | 2023-2024
+**Veracity Labs** | AI Engineering | 2023-Present
 - Architected AI-powered web analysis platform combating misinformation using LLM-based content analysis
 - Built Python/Scrapy scrapers integrated with OpenAI for intelligent page classification
 - Created BigQuery data pipelines processing thousands of web sources for desinformation likelihood scoring
 - Technologies: Python, OpenAI API, Scrapy, BigQuery, Neo4J
+
+**citizenM Hotels** | Technical Consultant & Performance Engineer | 2022-2025
+- Reduced server infrastructure by 80% (20 to 4 servers) through performance optimization
+- Prevented website outages during traffic spikes, ensuring 100% uptime during major campaigns
+- Delivered AI/Jupyter workshop and designed GDPR compliance architecture
 
 **Wayfair** | Development Team Lead | 2021-2022
 - Led technical development of intelligent route optimization system for large parcel delivery
