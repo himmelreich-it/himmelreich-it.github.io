@@ -2,7 +2,7 @@
 **AI Engineer & Software Architect**
 
 Amsterdam, The Netherlands  
-ohimmelreich@pm.me | [himmelreich.dev](https://himmelreich.dev) | [github.com/himmelreich-it](https://github.com/himmelreich-it)
+ohimmelreich@pm.me | [himmelreich.dev](https://himmelreich.dev) | [github.com/himmelreich-it](https://github.com/himmelreich-it) | [linkedin.com/in/oskar77](https://www.linkedin.com/in/oskar77)
 
 ## PROFILE
 
@@ -33,13 +33,13 @@ AI Engineer and Software Architect with 20+ years of experience, focused on AI-a
 - Added agent actions with human approval, a proactive review advisor and a Hostaway MCP server
 - Co-created the "team brain": a shared knowledge base of meetings, decisions and specs used by both people and AI coding assistants
 
-**Veracity Labs** | AI Engineering | 2023-Present
+**Veracity Labs** | Development and Architecture | 2023-Present
 - Architected AI-powered web analysis platform combating misinformation using LLM-based content analysis
 - Built Python/Scrapy scrapers integrated with OpenAI for intelligent page classification
-- Created BigQuery data pipelines processing thousands of web sources for desinformation likelihood scoring
+- Created BigQuery data pipelines processing thousands of web sources for disinformation likelihood scoring
 - Technologies: Python, OpenAI API, Scrapy, BigQuery, Neo4J
 
-**citizenM Hotels** | Technical Consultant & Performance Engineer | 2022-2025
+**citizenM Hotels** | Technical Consultant & Performance Engineer | 2023-2025
 - Reduced server infrastructure by 80% (20 to 4 servers) through performance optimization
 - Prevented website outages during traffic spikes, ensuring 100% uptime during major campaigns
 - Delivered AI/Jupyter workshop and designed GDPR compliance architecture
@@ -51,7 +51,7 @@ AI Engineer and Software Architect with 20+ years of experience, focused on AI-a
 - Technologies: Java, Neo4J, Spring Boot, PostgreSQL, Kafka, Event-driven architecture
 
 ### **Co-Founder & CTO**
-*Juakali | Amsterdam | 2018 - 2020*
+*Juakali | Amsterdam | 2018 - 2021*
 
 - Architected cloud-native platform digitizing microfinance operations
 - Built multi-tenant microservices architecture on Google Cloud Platform
@@ -82,7 +82,7 @@ AI Engineer and Software Architect with 20+ years of experience, focused on AI-a
 
 ## EDUCATION & CERTIFICATIONS
 
-**MSc Psychology** (University of Amsterdam, 2008) • **Spring Professional** (VMware, 2021) • **Google Cloud Architecture** (2020) • **Professional Scrum Master I** (2018)
+**MSc Psychology / Cultural Anthropology** (University of Amsterdam, 2008) • **Spring Professional** (VMware, 2021) • **Architecting with Google Compute Engine Specialization** (Coursera, 2020) • **Professional Scrum Master I** (2018)
 
 ---
 
